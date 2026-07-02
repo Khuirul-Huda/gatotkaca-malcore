@@ -1,0 +1,13 @@
+.gradle/
+build/
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+core
+core.*
+hs_err_pid*.log
+.DS_Store
+*.apk
+/tmp/
