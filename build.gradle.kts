@@ -10,6 +10,16 @@ repositories {
     maven("https://jitpack.io")
 }
 
+java {
+    toolchain {
+        languageVersion.set(org.gradle.jvm.toolchain.JavaLanguageVersion.of(21))
+    }
+}
+
+kotlin {
+    jvmToolchain(21)
+}
+
 dependencies {
     implementation("com.github.zhkl0228:unidbg-android:0.9.9")
     implementation("org.slf4j:slf4j-api:2.0.9")
